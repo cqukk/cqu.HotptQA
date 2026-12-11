@@ -1,0 +1,33 @@
+[
+  {
+    "_id": "demo_001",
+    "question": "Were Scott Derrickson and Ed Wood of the same nationality?",
+    "answer": "yes",
+    "supporting_facts": {"title": ["Scott Derrickson", "Ed Wood"], "sent_id": [0, 0]},
+    "context": {
+      "title": ["Scott Derrickson", "Ed Wood", "Earth"],
+      "sentences": [
+        ["Scott Derrickson is an American director, screenwriter and producer.", "He is known for horror films."],
+        ["Edward Davis Wood Jr. was an American filmmaker and actor.", "He is often called the worst director ever."],
+        ["Earth is the third planet from the Sun."]
+      ]
+    },
+    "type": "comparison",
+    "level": "hard"
+  },
+  {
+    "_id": "demo_002",
+    "question": "Which band was the singer of Mother Love Bone formerly a member of?",
+    "answer": "Malfunkshun",
+    "supporting_facts": {"title": ["Mother Love Bone", "Return to Olympus"], "sent_id": [1, 0]},
+    "context": {
+      "title": ["Mother Love Bone", "Return to Olympus"],
+      "sentences": [
+        ["Mother Love Bone was an American rock band formed in Seattle in 1987.", "The lead singer was Andrew Wood."],
+        ["Return to Olympus is the only album by Malfunkshun.", "It was released after singer Andrew Wood died in 1990."]
+      ]
+    },
+    "type": "bridge",
+    "level": "hard"
+  }
+]
